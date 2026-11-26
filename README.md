@@ -1,0 +1,1 @@
+# blad_koniec_S-k.jpg
